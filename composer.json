@@ -1,0 +1,36 @@
+{
+    "name": "pouya1364/de-plz",
+    "description": "German postal codes (PLZ) for PHP: validation, federal state (Bundesland) lookup and routing zone. No dependencies, no address dataset.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["plz", "postleitzahl", "postal-code", "zip-code", "germany", "deutschland", "bundesland", "validation"],
+    "authors": [
+        {
+            "name": "pouya1364",
+            "email": "pouya1364@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^11.5 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {"Pouya1364\\DePlz\\": "src/"}
+    },
+    "autoload-dev": {
+        "psr-4": {"Pouya1364\\DePlz\\Tests\\": "tests/"}
+    },
+    "scripts": {
+        "test": "phpunit",
+        "stan": "phpstan analyse",
+        "style": "pint --test",
+        "check": ["@test", "@stan", "@style"]
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
