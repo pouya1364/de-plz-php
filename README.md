@@ -1,5 +1,10 @@
 # de-plz for PHP
 
+[![Latest version](https://img.shields.io/packagist/v/pouya1364/de-plz.svg)](https://packagist.org/packages/pouya1364/de-plz)
+[![Total downloads](https://img.shields.io/packagist/dt/pouya1364/de-plz.svg)](https://packagist.org/packages/pouya1364/de-plz)
+[![PHP version](https://img.shields.io/packagist/dependency-v/pouya1364/de-plz/php.svg)](https://packagist.org/packages/pouya1364/de-plz)
+[![License](https://img.shields.io/packagist/l/pouya1364/de-plz.svg)](LICENSE)
+
 Validate a German postal code (Postleitzahl, PLZ) and find its federal state (Bundesland), without shipping or querying a full address dataset.
 
 Most German forms and checkouts need to check a PLZ, and many need the Bundesland as well, for example for public holidays, shipping rules or statistics. This package answers both from a small built-in range table. It has no runtime dependencies and makes no network calls.
