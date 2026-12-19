@@ -1,5 +1,6 @@
 # de-plz for PHP
 
+[![CI](https://github.com/pouya1364/de-plz-php/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pouya1364/de-plz-php/actions/workflows/ci.yml)
 [![Latest version](https://img.shields.io/packagist/v/pouya1364/de-plz.svg)](https://packagist.org/packages/pouya1364/de-plz)
 [![Total downloads](https://img.shields.io/packagist/dt/pouya1364/de-plz.svg)](https://packagist.org/packages/pouya1364/de-plz)
 [![PHP version](https://img.shields.io/packagist/dependency-v/pouya1364/de-plz/php.svg)](https://packagist.org/packages/pouya1364/de-plz)
