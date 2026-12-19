@@ -20,6 +20,8 @@ composer require pouya1364/de-plz
 
 Requires PHP 8.2 or newer.
 
+Using Laravel? [pouya1364/de-plz-laravel](https://github.com/pouya1364/de-plz-laravel) adds a `GermanPlz` validation rule with English and German messages.
+
 ## Quick start
 
 ```php
